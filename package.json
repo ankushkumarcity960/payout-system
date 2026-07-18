@@ -1,0 +1,14 @@
+{
+  "name": "payout-system",
+  "version": "1.0.0",
+  "description": "User Payout Management System - Advance payout, reconciliation, withdrawal & failed-payout recovery",
+  "main": "src/api/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/api/server.js",
+    "test": "node tests/test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
